@@ -1,11 +1,11 @@
-# StartRescue 🚑
+# StartRescue 
 
 Aplicativo Android para **simulação do protocolo START** (triagem em múltiplas vítimas) — focado em **educação e treinamento**.  
 Feito em **Kotlin + Jetpack Compose**.
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Fluxo START completo (deambula → respiração → FR → TEC/CRT → obediência a comandos)
 - Hemorragia exsanguinante com **torniquete obrigatório**
@@ -17,7 +17,7 @@ Feito em **Kotlin + Jetpack Compose**.
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 <p align="center">
   <a href="docs/home.png"><img src="docs/home.png" alt="Home (dark)" width="320" /></a>
@@ -46,13 +46,13 @@ Feito em **Kotlin + Jetpack Compose**.
   </a>
 </p>
 
-## 📄 Relatório de exemplo (PDF)
-➡️ [Abrir resultado de triagem (PDF)](docs/resultado_triagem.pdf)
+## Relatório de exemplo (PDF)
+[Abrir resultado de triagem (PDF)](docs/resultado_triagem.pdf)
 
 
 ---
 
-## 🔗 Política de Privacidade
+## Política de Privacidade
 
 PT: https://rodrigocezartech.github.io/startrescue-privacy/politica.html
 
@@ -63,7 +63,7 @@ EN: https://rodrigocezartech.github.io/startrescue-privacy/privacy.html
 
 ---
 
-## 🛠️ Tech
+## Tech
 
 - Kotlin • Jetpack Compose (Material 3)
 - ViewModel/State + corrotinas
@@ -71,7 +71,7 @@ EN: https://rodrigocezartech.github.io/startrescue-privacy/privacy.html
 
 ---
 
-## 📦 Build / Versão
+## Build / Versão
 
 Edite em `app/build.gradle.kts`:
 
